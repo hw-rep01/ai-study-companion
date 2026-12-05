@@ -84,3 +84,5 @@ export async function askGemini({ parts = [], instructions, json = true }) {
     throw new AppError('تعذر قراءة استجابة الذكاء الاصطناعي. أعد المحاولة.', 502);
   }
 }
+
+
