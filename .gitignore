@@ -1,0 +1,16 @@
+# الاعتمادات
+node_modules/
+
+# المفاتيح والإعدادات السرية
+.env
+server/.env
+client/.env
+
+# ناتج البناء
+client/dist/
+dist/
+
+# ملفات النظام
+.DS_Store
+Thumbs.db
+*.log
